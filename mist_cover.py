@@ -22,7 +22,7 @@ class Cover(Scene):
 		e=Polygon(*path(),color=W,fill_color=W,fill_opacity=1,stroke_opacity=0,stroke_width=0)
 		e.set_sheen_direction(UP).set_fill(color=grad(),opacity=1)
 		h=Polygon(*hole(),color=BLACK,fill_color=BLACK,fill_opacity=1,stroke_opacity=0,stroke_width=0)
-		g=VGroup(*[Text(c,font="Microsoft YaHei",weight=BOLD,font_size=242,color=W) for c in "延济联禁"])
+		g=VGroup(*[Text(c,font="SimHei",weight=BOLD,font_size=242,color=W) for c in "延济联禁"])
 		for c,y in zip(g,(16,12,8,4)):c.stretch_to_fit_width(4).stretch_to_fit_height(4).move_to(P(17,y))
 		f=MathTex(r"\mathrm{Yoki}\hspace{1.671em}\cdot\hspace{1.671em}\mathrm{Ranki}",color=W).scale_to_fit_height(1).stretch_to_fit_width(12).move_to(P(8,1.5))
 		self.add(e,h,g,f)
